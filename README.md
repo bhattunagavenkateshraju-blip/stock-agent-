@@ -1,4 +1,4 @@
-Absolutely. If you're using an AI coding assistant to create/rewrite your GitHub Profile README, use this prompt. It is designed to position you as an Automation Developer / AI Automation Engineer, while showcasing projects around n8n, Python, APIs, AI agents, web automation, and cloud.
+
 
 Copy-paste prompt
 
